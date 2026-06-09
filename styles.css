@@ -1,0 +1,147 @@
+:root {
+  --Fundo-Principal: #0f0c1b;
+  --Fundo-Secundario: #1a162b;
+  --Texto-Principal: #ffffff;
+  --Botao-Destaque: #5865f2;
+  --Destaque-Secundario: #eb459e;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-image: linear-gradient(180deg, #0f0c1b 0%, #1a162b 100%);
+  background-attachment: fixed;
+  color: white;
+}
+
+/* .container-header {
+  background-color: var(--Fundo-Principal);
+  color: var(--Texto-Principal);
+  display: flex;
+  justify-content: space-around;
+  flex-direction: row;
+  padding: 1.5rem;
+} */
+
+.container-header {
+  /* 1. Deixa o header fixo no topo */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000; /* Garante que o header fique por cima de todo o resto do site */
+
+  /* 2. Cores e Alinhamento */
+  background-color: rgba(
+    15,
+    12,
+    27,
+    0.85
+  ); /* Mesma cor do seu fundo, mas com transparência */
+  backdrop-filter: blur(
+    10px
+  ); /* Efeito de vidro fosco (Glassmorphism) muito elegante */
+  box-sizing: border-box;
+  padding: 15px 5%; /* Espaçamento interno */
+
+  /* 3. A Sombra (Box Shadow) */
+  /* Sintaxe: horizontal vertical desfoque espalhamento cor */
+  box-shadow: 0 4px 20px rgba(88, 101, 242, 0.15);
+
+  /* Layout do conteúdo dentro do header (opcional, mude se já tiver o seu) */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container-header h2 {
+  font-size: 25px;
+  font-family: "Playwrite GB J", cursive;
+}
+
+.button-header {
+  color: var(--Texto-Principal);
+  background-color: var(--Botao-Destaque);
+  border-radius: 16px;
+  padding: 10px 50px;
+  font-size: 18px;
+  font-weight: 600;
+  border-style: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.button-header:hover {
+  background-color: var(--Destaque-Secundario);
+}
+
+.list-container {
+  margin: auto 3px;
+  text-decoration: none;
+  list-style: none;
+  text-align: center;
+}
+
+.list-container a {
+  text-decoration: none;
+  text-align: center;
+  color: var(--Texto-Principal);
+  padding: 5px;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.list-container a:hover {
+  color: var(--Botao-Destaque);
+}
+
+.container-main {
+  min-height: 100vh;
+  padding: 40px 80px;
+  margin-top: 100px;
+}
+
+.div-img h1 {
+  text-align: center;
+  color: white;
+  font-size: 3rem;
+  margin-bottom: 60px;
+}
+
+.content-main {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+}
+
+.content-main img {
+  width: 520px;
+  max-width: 100%;
+}
+
+.content-main p {
+  max-width: 620px;
+  color: white;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  text-align: left;
+}
+.divisor-simples {
+  border: none;
+  height: 1px;
+  /* Usa a cor secundária do Discord com um pouco de transparência */
+  background-color: rgba(88, 101, 242, 0.2);
+  margin: 30px auto; /* Dá um bom espaço acima e abaixo da linha */
+  width: 80%; /* Não ocupa a tela inteira, deixando o design mais elegante */
+}
